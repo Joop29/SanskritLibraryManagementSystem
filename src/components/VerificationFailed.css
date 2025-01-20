@@ -1,0 +1,20 @@
+.verification-failed-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+    text-align: center;
+    margin: 0; /* Remove the margin-top */
+    }
+    
+    .verification-failed-title {
+      color: #4a4a4a;
+      font-size: 24px;
+    }
+    
+    .verification-failed-text {
+      color: #606060;
+      font-size: 18px;
+    }
+    

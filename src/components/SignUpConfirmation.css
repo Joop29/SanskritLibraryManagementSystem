@@ -1,0 +1,19 @@
+.sign-up-confirmation-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full viewport height */
+  text-align: center;
+  margin: 0; /* Remove the margin-top */
+}
+
+.sign-up-confirmation-title {
+  color: #333;
+  font-size: 24px;
+}
+
+.sign-up-confirmation-text {
+  color: #666;
+  font-size: 18px;
+}

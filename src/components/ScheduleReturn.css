@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Basic page styles */
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+  }
+  
+  .book-return {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .page-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: #2c3e50;
+  }
+  
+  .error {
+    color: #e74c3c;
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .return-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: flex-start; /* Align items to the left */
+  }
+  
+  .form-label {
+    font-size: 1.1rem;
+    color: #34495e;
+    margin-left: 0; /* Remove any default margin */
+    width: 100%;
+  }
+  
+  .form-input {
+    margin-top: 0.5rem;
+    padding: 0.8rem;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    width: 100%;
+  }
+  
+  .form-input:focus {
+    border-color: #3498db;
+    outline: none;
+  }
+  
+  .submit-btn {
+    padding: 1rem;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .submit-btn:hover {
+    background-color: #2980b9;
+  }
+  
+  .confirmation-message {
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 2rem;
+    background-color: #eafaf1;
+    border-radius: 8px;
+  }
+  
+  /* React Calendar Styling */
+  .react-calendar {
+    width: 100%; /* Make the calendar responsive */
+    max-width: 300px; /* Adjust size as needed */
+    margin-left: 0; /* Align the calendar to the left */
+    border: none; /* Remove any borders around the calendar */
+    box-shadow: none; /* Remove any shadow effect */
+  }
+  
+  /* React Calendar Header Styling */
+  .react-calendar__navigation {
+    background-color: #3498db; /* Header background color */
+    color: white; /* White text for the header */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  /* Remove hover effect on navigation buttons */
+  .react-calendar__navigation button {
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 0.8rem; /* Slightly smaller font size */
+    cursor: pointer;
+    transition: none; /* Remove hover color change */
+  }
+  
+  /* Remove any hover background on the calendar tiles */
+  .react-calendar__tile:hover {
+    background-color: transparent !important; /* No background color change on hover */
+    color: #333; /* Keep the text color consistent */
+  }
+  
+  /* Remove hover effect for buttons */
+  .react-calendar__navigation button:hover {
+    background-color: transparent !important; /* No hover background for navigation buttons */
+    color: black;
+  }
+  
+  .react-calendar__month-view__header__label {
+    font-size: 1px;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  /* Styling for weekdays and days */
+  .react-calendar__month-view__weekdays {
+    color: black;
+  }
+  
+  .react-calendar__month-view__days__day {
+    color: #333; /* Black text for days */
+  }
+  
+  .react-calendar__month-view__days__day--weekend {
+    font-weight: bold; /* Bold for weekend days */
+  }
+  
+  .react-calendar__tile--disabled {
+    background-color: #f0f0f0 !important;
+    color: #ccc !important;
+    pointer-events: none; /* Disable clicking */
+  }
+  
+  /* Styling for Active/Enabled Dates */
+  .react-calendar__tile {
+    background-color: transparent;
+    color: #333; /* Black color for enabled dates */
+  }
+  
+  /* Styling for the selected date */
+  .react-calendar__tile--active {
+    background-color: #3498db; /* Highlight color for selected date */
+    color: white;
+  }
+  
+  /* Styling for available/unavailable dates */
+  .react-calendar__tile--available {
+    color: black; /* Available dates will be black */
+  }
+  
+  .react-calendar__tile--unavailable {
+    color : #ccc; /* Unavailable dates will be grayed out */
+    pointer-events: none; /* Disable clicking on unavailable dates */
+  }
+  
+  /* Hover effect for calendar dates */
+  .react-calendar__tile:hover {
+    background-color: black !important; /* Set hover background to black */
+    color: white !important; /* Change text color to white when hovered */
+  }
+  
+  
+  /* Responsive Styles for smaller screens */
+  @media (max-width: 768px) {
+    .book-return {
+      padding: 1.5rem;
+    }
+  
+    .page-title {
+      font-size: 1.6rem;
+    }
+  
+    .form-input {
+      font-size: 1rem;
+    }
+  
+    .submit-btn {
+      font-size: 1rem;
+    }
+  }
+  
