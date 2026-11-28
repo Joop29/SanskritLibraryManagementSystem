@@ -4,11 +4,6 @@ A full-stack library management system for Samskrita Bharati, giving elementary 
 Greater Toronto Area access to Sanskrit reading materials. Students browse and borrow books, schedule
 pickups and returns, and track their orders, while admins manage the catalogue, pickup times and users.
 
-> **Team project.** This is a cleaned copy of the original team repository,
-> [HridayJuneja1/SamskritaBharati2](https://github.com/HridayJuneja1/SamskritaBharati2).
-> Installed packages (`node_modules`), build output, uploaded files and environment secrets have been
-> left out; see [Setup](#setup) to run it with your own configuration.
-
 ## Features
 
 **Students / users**
