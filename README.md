@@ -44,16 +44,3 @@ src/config/        i18n setup
 3. Run `npm start` to start the API server and the React app together.
 4. Run `npm test` to run the test suite.
 
-## Team
-
-| Member | GitHub |
-| --- | --- |
-| Hriday Juneja | [@HridayJuneja1](https://github.com/HridayJuneja1) |
-| Jeff Su | [@Joop29](https://github.com/Joop29) |
-
-<!-- TODO: add any other teammates here. -->
-
-## My contributions (Jeff Su)
-
-<!-- TODO: describe what you built, e.g. screens, API routes, database models, tests. -->
-- _To be added_
